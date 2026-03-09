@@ -29,8 +29,8 @@ export default function Navbar() {
           isScrolled ? 'glass shadow-lg shadow-black/5' : 'bg-transparent'
         }`}>
           <a href="#home" className="text-xl font-bold tracking-tighter text-slate-900 flex items-center gap-2">
-            <span className="w-8 h-8 bg-slate-900 text-white flex items-center justify-center rounded-lg text-sm font-black">MV</span>
-            <span className="hidden sm:inline">JAPHET</span>
+            <span className="w-8 h-8 bg-slate-900 text-white flex items-center justify-center rounded-lg text-sm font-black">SY</span>
+            <span className="hidden sm:inline">Sifa yemba </span>
           </a>
 
           {/* Desktop Menu */}

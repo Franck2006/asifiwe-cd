@@ -2,97 +2,92 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { ArrowUpRight, Download, Mail, MapPin, MousePointer2 } from 'lucide-react';
 import HeroSectionImage from '../../assets/hero-section-img.jpeg';
+import imag_1 from '../../assets/a.jpeg';
 
 export default function Hero() {
   return (
-    <section id="home" className="relative min-h-screen flex flex-col justify-center pt-32 lg:pt-48 pb-20 overflow-hidden bg-white subtle-grid">
-      <div className="container mx-auto px-6 lg:px-12 grid lg:grid-cols-12 gap-12 items-center relative z-10">
+    <section id="home" className="relative min-h-screen flex flex-col justify-center pt-20 lg:pt-32 pb-16 overflow-hidden bg-white">
+      <div className="container mx-auto px-6 lg:px-12 grid lg:grid-cols-2 gap-16 items-center relative z-10">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 1, ease: [0.16, 1, 0.3, 1] }}
-          className="lg:col-span-7"
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+          className="lg:col-span-1"
         >
-          <div className="flex items-center gap-4 mb-10">
-            <div className="w-16 h-[2px] bg-slate-900" />
-            <span className="text-[12px] uppercase tracking-[0.4em] font-black text-slate-900">
+          <div className="mb-8">
+            <p className="text-sm uppercase tracking-widest font-semibold text-slate-500 mb-2">
               Informatique de Gestion
-            </span>
+            </p>
+            <h1 className="text-5xl lg:text-6xl font-bold leading-tight text-slate-900 mb-6">
+              Sifa  <br />
+              yemba  <br />
+              <span className="text-slate-400">Sifa yemba </span>
+            </h1>
           </div>
           
-          <h1 className="text-7xl lg:text-9xl font-black leading-[0.85] tracking-tighter text-slate-900 mb-10 text-balance">
-            MBUSA <br />
-            VINYATSI <br />
-            <span className="text-slate-300">JAPHET.</span>
-          </h1>
-          
-          <p className="text-xl text-slate-500 mb-14 max-w-xl leading-relaxed font-medium">
-            Architecte de systèmes d'information en devenir. 
-            Je structure la donnée pour transformer la vision d'entreprise en réalité opérationnelle.
+          <p className="text-base text-slate-600 mb-12 max-w-lg leading-relaxed font-regular">
+            Architecte de systèmes d'information. Je structure et transforme la donnée pour convertir la vision d'entreprise en solutions opérationnelles efficaces.
           </p>
           
-          <div className="flex flex-wrap gap-8 items-center">
+          <div className="flex flex-wrap gap-4 items-center mb-12">
             <a 
               href="#contact" 
-              className="group px-12 py-6 bg-slate-900 text-white rounded-full font-bold hover:bg-slate-800 transition-all flex items-center gap-4 shadow-2xl shadow-slate-900/30"
+              className="px-8 py-3 bg-slate-900 text-white rounded-lg font-semibold hover:bg-slate-800 transition-colors"
             >
-              Me Contacter <ArrowUpRight size={22} className="group-hover:rotate-45 transition-transform" />
+              Me Contacter
             </a>
             <button 
-              className="group px-12 py-6 bg-white text-slate-900 border-2 border-slate-900 rounded-full font-bold hover:bg-slate-900 hover:text-white transition-all flex items-center gap-4"
+              className="px-8 py-3 bg-slate-100 text-slate-900 rounded-lg font-semibold hover:bg-slate-200 transition-colors flex items-center gap-2"
             >
-              Télécharger CV <Download size={22} className="group-hover:translate-y-1 transition-transform" />
+              <Download size={18} />
+              Télécharger CV
             </button>
           </div>
 
-          <div className="mt-24 grid grid-cols-2 sm:grid-cols-3 gap-12 border-t border-slate-100 pt-12">
+          <div className="grid grid-cols-2 gap-8 pt-8 border-t border-slate-200">
             <div>
-              <p className="text-[11px] uppercase tracking-widest font-black text-slate-400 mb-3">Localisation</p>
-              <div className="flex items-center gap-3 text-slate-900 font-black text-sm">
+              <p className="text-xs uppercase tracking-wider font-semibold text-slate-500 mb-2">Localisation</p>
+              <p className="text-slate-900 font-medium flex items-center gap-2">
                 <MapPin size={16} className="text-slate-400" />
-                <span>GOMA, RDC</span>
-              </div>
+                GOMA, RDC
+              </p>
             </div>
             <div>
-              <p className="text-[11px] uppercase tracking-widest font-black text-slate-400 mb-3">Email Pro</p>
-              <div className="flex items-center gap-3 text-slate-900 font-black text-sm">
+              <p className="text-xs uppercase tracking-wider font-semibold text-slate-500 mb-2">Email</p>
+              <p className="text-slate-900 font-medium flex items-center gap-2">
                 <Mail size={16} className="text-slate-400" />
-                <span>vinyatsijaphet@gmail.com</span>
-              </div>
+                  Raphaellasifa@gmail.com
+              </p>
             </div>
           </div>
         </motion.div>
 
         <motion.div
-          initial={{ opacity: 0, scale: 0.9 }}
+          initial={{ opacity: 0, scale: 0.95 }}
           animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1], delay: 0.3 }}
-          className="lg:col-span-5 relative hidden lg:block"
+          transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.2 }}
+          className="lg:col-span-1 relative hidden lg:block"
         >
-          <div className="relative aspect-[4/5] rounded-[60px] overflow-hidden shadow-[0_50px_100px_-20px_rgba(0,0,0,0.15)] grayscale hover:grayscale-0 transition-all duration-1000 group">
+          <div className="relative aspect-[3/4] rounded-2xl overflow-hidden shadow-lg">
             <img 
-              src={HeroSectionImage} 
+              src={imag_1} 
               alt="Mbusa Vinyatsi Japhet" 
-              className="w-full h-full object-cover scale-110 group-hover:scale-100 transition-transform duration-1000"
+              className="w-full h-full object-cover"
               referrerPolicy="no-referrer"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-slate-900/60 via-transparent to-transparent opacity-60" />
           </div>
           
-          {/* Floating Badge */}
           <motion.div 
-            initial={{ x: 20, opacity: 0 }}
-            animate={{ x: 0, opacity: 1 }}
-            transition={{ delay: 1, duration: 0.8 }}
-            className="absolute -bottom-12 -left-12 glass p-10 rounded-[48px] shadow-2xl max-w-[280px] border border-white/40"
+            initial={{ y: 10, opacity: 0 }}
+            animate={{ y: 0, opacity: 1 }}
+            transition={{ delay: 0.5, duration: 0.6 }}
+            className="absolute -bottom-8 -right-8 bg-white p-6 rounded-xl shadow-lg border border-slate-100"
           >
-            <div className="flex items-baseline gap-2 mb-2">
-              <span className="text-5xl font-black text-slate-900">L2</span>
-              <span className="text-slate-400 font-bold">ISIG</span>
+            <div className="flex items-baseline gap-2 mb-1">
+              <span className="text-3xl font-bold text-slate-900">L2</span>
+              <span className="text-slate-500 text-sm font-semibold">ISIG</span>
             </div>
-            <p className="text-[12px] uppercase tracking-[0.2em] font-black text-slate-500 leading-tight">
-              Informatique Appliquée à la Gestion
-            </p>
+            <p className="text-xs text-slate-600">Informatique Appliquée à la Gestion</p>
           </motion.div>
         </motion.div>
       </div>
@@ -101,17 +96,16 @@ export default function Hero() {
       <motion.div 
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
-        transition={{ delay: 1.5 }}
-        className="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center gap-4 text-slate-300"
+        transition={{ delay: 1.2 }}
+        className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-3 text-slate-400"
       >
-        <span className="text-[10px] uppercase tracking-[0.5em] font-black">Scroll</span>
-        <div className="w-[2px] h-12 bg-slate-100 relative overflow-hidden">
-          <motion.div 
-            animate={{ y: [0, 48] }}
-            transition={{ repeat: Infinity, duration: 1.5, ease: "easeInOut" }}
-            className="absolute top-0 left-0 w-full h-1/2 bg-slate-900"
-          />
-        </div>
+        <span className="text-xs uppercase tracking-widest font-semibold">Scroll</span>
+        <motion.div
+          animate={{ y: [0, 8, 0] }}
+          transition={{ repeat: Infinity, duration: 2, ease: "easeInOut" }}
+        >
+          <MousePointer2 size={20} className="rotate-90" />
+        </motion.div>
       </motion.div>
     </section>
   );
