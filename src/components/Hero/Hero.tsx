@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { ArrowUpRight, Download, Mail, MapPin, MousePointer2 } from 'lucide-react';
 import HeroSectionImage from '../../assets/hero-section-img.jpeg';
-import imag_1 from '../../assets/a.jpeg';
+import imag_1 from '../../assets/b.jpeg';
 
 export default function Hero() {
   return (
@@ -19,9 +19,9 @@ export default function Hero() {
               Informatique de Gestion
             </p>
             <h1 className="text-5xl lg:text-6xl font-bold leading-tight text-slate-900 mb-6">
-              Sifa  <br />
-              yemba  <br />
-              <span className="text-slate-400">Sifa yemba </span>
+              Asifiwe <br />
+              Kanyamire   <br />
+              <span className="text-slate-400">Asnath </span>
             </h1>
           </div>
           
@@ -56,7 +56,7 @@ export default function Hero() {
               <p className="text-xs uppercase tracking-wider font-semibold text-slate-500 mb-2">Email</p>
               <p className="text-slate-900 font-medium flex items-center gap-2">
                 <Mail size={16} className="text-slate-400" />
-                  Raphaellasifa@gmail.com
+                  Asnathkanyabire@gmail.com 
               </p>
             </div>
           </div>

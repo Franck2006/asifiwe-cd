@@ -19,7 +19,7 @@ export default function Contact() {
               <Mail className="text-slate-950" size={28} />
             </div>
             <p className="text-sm text-slate-600 mb-2">Email</p>
-            <p className="font-semibold text-lg">Sifa yemba </p>
+            <p className="font-semibold text-lg">Asnathkanyabire@gmail.com </p>
           </div>
           
           <div className="text-center">
@@ -27,7 +27,7 @@ export default function Contact() {
               <Phone className="text-slate-950" size={28} />
             </div>
             <p className="text-sm text-slate-600 mb-2">Téléphone</p>
-            <p className="font-semibold text-lg">0989951869</p>
+            <p className="font-semibold text-lg">0976217745</p>
           </div>
 
           <div className="text-center">
@@ -98,7 +98,7 @@ export default function Contact() {
               </a>
             ))}
           </div>
-          <p className="text-sm text-slate-600">© {new Date().getFullYear()} Sifa yemba . Tous droits réservés.</p>
+          <p className="text-sm text-slate-600">© {new Date().getFullYear()} Asifiwe Kanyamire Asnath . Tous droits réservés.</p>
         </div>
       </div>
     </section>
