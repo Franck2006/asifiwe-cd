@@ -27,7 +27,7 @@ export default function Contact() {
               <Phone className="text-slate-950" size={28} />
             </div>
             <p className="text-sm text-slate-600 mb-2">Téléphone</p>
-            <p className="font-semibold text-lg">+243 976 519 877</p>
+            <p className="font-semibold text-lg">0989951869</p>
           </div>
 
           <div className="text-center">
